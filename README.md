@@ -40,6 +40,7 @@ https://leetcode.com/u/Kushwah1/
 | [0001-two-sum](https://github.com/Kushwah1/leetcode-java-solutions/tree/main/0001-two-sum/) | Easy |
 | [0004-median-of-two-sorted-arrays](https://github.com/Kushwah1/leetcode-java-solutions/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0565-array-nesting](https://github.com/Kushwah1/leetcode-java-solutions/tree/main/0565-array-nesting/) | Medium |
+| [0896-monotonic-array](https://github.com/Kushwah1/leetcode-java-solutions/tree/main/0896-monotonic-array/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
